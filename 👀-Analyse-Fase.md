@@ -1,4 +1,4 @@
-Ik begonnen met te kijken naar wat voor component ik uit wou gaan bouwen. CMD heeft zelf geen carousel component dus heb ik besloten om deze from scratch uit gaan bouwen.
+Ik ben begonnen met te kijken naar wat voor component ik uit wou gaan bouwen. CMD heeft zelf geen carousel component dus heb ik besloten om deze from scratch uit gaan bouwen.
 
 ## Desk research
 Om te beginnen ben ik begonnen met desk research. Ik ben online gaan kijken naar voorbeelden van carousels om te kijken wat voor varianten het meest populair zijn en welke handige of toffe features hadden. Dit heb ik gedaan door te kijken op sites zoals: [codepen](https://codepen.io), [dribbble](https://dribbble.com) en [awwwards](https://awwwards.com). Nadat ik wat ideeen heb opgedaan ben ik begonnen met het opstellen van een MVP voor mijn component. Dit is iets wat ik later weer kan gebruiken zodra ik doormiddel van de harris profile ga kijken welk ideeen viable is voor de component library.
