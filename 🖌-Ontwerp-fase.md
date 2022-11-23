@@ -15,5 +15,11 @@ Nadat ik alle schetsen heb gemaakt ben ik gaan kijken welke schetsen ik wil gaan
 
 Ik heb gekozen voor deze schetsen omdat deze mij het meest aanspraken.
 
+## Hifi
+Na de keuze gemaakt te hebben van mijn schets ben ik 4 variaties uit gaan werken in figma.
+
+![image](https://user-images.githubusercontent.com/30351629/203551061-7148a8c9-cd19-48a5-87b8-c0c9b9da05eb.png)
+
+
 
 
