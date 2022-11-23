@@ -27,5 +27,13 @@ Om wat ideeen te genereren voor mijn carousel components heb ik twee morphologic
 <img src="https://user-images.githubusercontent.com/30351629/203134906-75b3fddb-24c6-4b91-a06d-9e4d932b8130.jpeg" alt="morphological chart" width="450" />
 <img src="https://user-images.githubusercontent.com/30351629/203134917-b5f7b04f-216e-4a1f-96fb-caf689f22a50.jpeg" alt="morphological chart" width="450" />
 
+## Harris profile
+Na mijn schetsen gekozen te hebben in de ontwerp fase heb ik een Harris profile gemaakt voor alle 3 de schetsen. Ik kwam al gauw tot de conclusie dat alle 3 de schetsen voldoen aan de criteria die ik eerder had gedefineerd.
+
+<img src="https://user-images.githubusercontent.com/30351629/203542394-4b223cc2-2b3d-4bda-b09f-3a3ccb710b49.jpeg" width="350" />
+
+Ik heb uiteindelijk toch gekozen voor schets #01 omdat deze carousel ook een indicator heeft voor het aantal items in de carousel.
+
+
 
 
