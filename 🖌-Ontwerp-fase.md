@@ -15,11 +15,20 @@ Nadat ik alle schetsen heb gemaakt ben ik gaan kijken welke schetsen ik wil gaan
 
 Ik heb gekozen voor deze schetsen omdat deze mij het meest aanspraken.
 
+## Definitieve keuze
+Na te kijken naar alle 3 de schetsen heb ik uiteindelijk gekozen voor schets #01 omdat deze de optie heeft om alles te controlleren doormiddel van buttons maar ook duidelijkheid heeft over hoeveel items erin zitten doormiddel van de dots in de carousel.
+
+## Breakpoint schetsen
+
+<img src="" width="400" />
+
 ## Hifi
 Na de keuze gemaakt te hebben van mijn schets ben ik 4 variaties uit gaan werken in figma.
 
 ![image](https://user-images.githubusercontent.com/30351629/203551061-7148a8c9-cd19-48a5-87b8-c0c9b9da05eb.png)
 
+![IMG_7687](https://user-images.githubusercontent.com/30351629/204242853-286931d2-ebe5-4185-8a7e-ef5ecb4db5c0.jpeg)
+![IMG_7686](https://user-images.githubusercontent.com/30351629/204242872-adc06030-4066-4723-a9f4-a3f90b5c1dcc.jpeg)
 
 
 
