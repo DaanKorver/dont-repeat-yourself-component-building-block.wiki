@@ -21,7 +21,8 @@ Na te kijken naar alle 3 de schetsen heb ik uiteindelijk gekozen voor schets #01
 ## Breakpoint schetsen
 
 ### Mobile
-<img src="https://user-images.githubusercontent.com/30351629/204242872-adc06030-4066-4723-a9f4-a3f90b5c1dcc.jpeg" width="600" />
+<img src="https://user-images.githubusercontent.com/30351629/204242872-adc06030-4066-4723-a9f4-a3f90b5c1dcc.jpeg" width="600" />  
+
 ### Desktop
 <img src="https://user-images.githubusercontent.com/30351629/204242853-286931d2-ebe5-4185-8a7e-ef5ecb4db5c0.jpeg" width="600" />
 
