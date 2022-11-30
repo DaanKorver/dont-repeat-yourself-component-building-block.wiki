@@ -1,1 +1,1 @@
-Documented by [Daan Korver](https://github.com/DaanKorver)
+Documented with ♥ by [Daan Korver](https://github.com/DaanKorver)
