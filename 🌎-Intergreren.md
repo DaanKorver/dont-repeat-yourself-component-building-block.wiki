@@ -1,0 +1,1 @@
+Mijn component maakt een deel uit van de [CMD Midterm components library](https://www.npmjs.com/package/cmd-midterm-components).Dit is een NPM package die gepublished staat voor iedereen om te gebruiken.
