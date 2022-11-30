@@ -4,5 +4,5 @@ Ik heb met mijn tab toets gecheckt of mijn carousel accessible was voor keyboard
 
 ## Lighthouse
 
-Dus ja, check dit.
+Dus ja, check dit.  
 ![image](https://user-images.githubusercontent.com/30351629/204774193-ffe1c60d-b05f-4eba-9bf8-366e0aee1ff8.png)
